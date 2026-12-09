@@ -46,3 +46,12 @@ Memory/
 .asha/cache/
 .asha/state/
 # <<< asha workspace private roots <<<
+# Asha Memory v2 recovery (managed)
+.asha/
+/Memory/
+/Work/memory-migration/
+/Work/session-state/
+# Asha Control private context (managed)
+/.asha/control-task.json
+/.asha/result.json
+/.asha/outbox/

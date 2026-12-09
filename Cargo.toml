@@ -27,7 +27,7 @@ curve25519-dalek = { version = "5", features = ["serde"] }
 subtle = "2.6"
 
 # Storage
-rusqlite = { version = "0.31", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled", "fallible_uint"] }
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }

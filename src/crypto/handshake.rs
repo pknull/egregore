@@ -62,7 +62,7 @@ pub struct ServerHandshake {
 
 impl ClientHandshake {
     pub fn new(network_key: [u8; 32], identity: Identity) -> Self {
-        let ephemeral_secret = EphemeralSecret::random_from_rng(rand::rngs::OsRng);
+        let ephemeral_secret = EphemeralSecret::random();
         let ephemeral_public = X25519Public::from(&ephemeral_secret);
         Self {
             network_key,
@@ -227,7 +227,7 @@ impl ClientHandshakeStep3 {
 
 impl ServerHandshake {
     pub fn new(network_key: [u8; 32], identity: Identity) -> Self {
-        let ephemeral_secret = EphemeralSecret::random_from_rng(rand::rngs::OsRng);
+        let ephemeral_secret = EphemeralSecret::random();
         let ephemeral_public = X25519Public::from(&ephemeral_secret);
         Self {
             network_key,

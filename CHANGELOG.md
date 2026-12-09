@@ -11,6 +11,7 @@ All notable changes to egregore are documented here. The format follows [Keep a 
 ### Changed
 
 - Promoted transport architecture, feature, and deployment documentation into the current Thallus documentation boundary.
+- Moved `ed25519-dalek` and `x25519-dalek` to 3.x and `curve25519-dalek` to 5.x (RUSTSEC-2026-0620). Wire formats, key files and signatures are unchanged; key and ephemeral-secret generation now draw from the OS generator directly.
 
 ### Removed
 
